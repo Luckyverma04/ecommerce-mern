@@ -2,7 +2,7 @@
 
 <img src="docs/banner.png" alt="React Router App" width="100%" />
 
-# 🧭 React Router App (E-commerce practice)
+# 🧭 React Router App (multi-page React practice)
 
 A multi-page **React + React Router** app: home, about, contact, login / signup, **bulk orders**, **payment** page, a user page with route params, and a **GitHub profile** page that loads data from the GitHub API.
 The app is in [`New/07reactRouter`](New/07reactRouter).
@@ -45,7 +45,6 @@ npm install
 npm run dev            # http://localhost:5173
 ```
 
-> ⚠️ `src/main.jsx` imports `./components/user/User.jsx`, but that file isn't in the repo yet, so the app won't build until it is added (or the import and `/user/:userid` route are removed).
 
 ---
 
